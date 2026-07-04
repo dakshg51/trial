@@ -1,0 +1,29 @@
+<!--
+summary_report.html — COB Summary Report Jinja2 Template
+
+This HTML template is rendered by output_tools.py (via Jinja2) to produce
+a comprehensive summary report of the full COB analysis for both claims.
+It is saved as an HTML file in outputs/reports/ and optionally converted
+to PDF via WeasyPrint.
+
+Template variables (injected by output_tools.py):
+    - {{ report_date }}              : date the report was generated
+    - {{ patients }}                 : list of patient objects (name, DOB, plans)
+    - {{ claims }}                   : list of claim objects with amounts
+    - {{ cob_decisions }}            : list of COB decision objects per claim
+    - {{ financial_breakdown }}      : itemized INR breakdown per claim
+    - {{ preauth_statuses }}         : pre-auth status per claim per insurer
+    - {{ chart_path }}               : relative path to the generated cost chart PNG
+    - {{ audio_path }}               : relative path to the generated MP3 briefing
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DuCO-Agent COB Summary Report</title>
+</head>
+<body>
+    <!-- Template content will be added in the output_tools phase -->
+    <p>COB Summary Report Template — Placeholder</p>
+</body>
+</html>

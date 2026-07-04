@@ -1,0 +1,13 @@
+google-cloud-aiplatform
+vertexai
+pytesseract
+Pillow
+pdfplumber
+fpdf2
+jinja2
+WeasyPrint
+matplotlib
+gTTS
+python-dotenv
+pytest
+rich

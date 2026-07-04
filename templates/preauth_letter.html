@@ -1,0 +1,30 @@
+<!--
+preauth_letter.html — Pre-Authorization Letter Jinja2 Template
+
+This HTML template is rendered by output_tools.py (via Jinja2) and then
+converted to a PDF using WeasyPrint. It produces a formal pre-authorization
+request letter addressed to the insurer on behalf of the patient.
+
+Template variables (injected by output_tools.py):
+    - {{ insurer_name }}       : name of the target insurance company
+    - {{ patient_name }}       : full name of the patient
+    - {{ member_id }}          : patient's member ID on this plan
+    - {{ procedure }}          : name of the medical procedure
+    - {{ diagnosis }}          : clinical diagnosis / ICD code
+    - {{ treating_physician }} : name of the treating doctor
+    - {{ hospital_name }}      : name of the hospital / clinic
+    - {{ estimated_cost_inr }} : estimated procedure cost in INR
+    - {{ date }}               : letter date (DD/MM/YYYY)
+    - {{ reference_number }}   : pre-auth reference number from preauth_checker
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pre-Authorization Request</title>
+</head>
+<body>
+    <!-- Template content will be added in the output_tools phase -->
+    <p>Pre-Authorization Letter Template — Placeholder</p>
+</body>
+</html>
